@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ClimaTempo | Previsão do Tempo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="cabecalho">
+
+            <div>
+                <h1>ClimaTempo</h1>
+                <p>Consulte a previsão do tempo da sua cidade</p>
+            </div>
+
+            <button id="btnTema" class="btn-tema">
+                🌙 Modo escuro
+            </button>
+
+        </header>
+
+        <section class="pesquisa">
+
+            <h2>Como está o clima hoje?</h2>
+
+            <form id="formPesquisa">
+
+                <input
+                    type="text"
+                    id="cidade"
+                    placeholder="Digite o nome da cidade..."
+                    required
+                >
+
+                <button type="submit">
+                    Pesquisar
+                </button>
+
+            </form>
+
+        </section>
+
+        <p id="mensagem" aria-live="polite"></p>
+
+        <section id="resultado" class="resultado">
+
+            <div class="clima-principal">
+
+                <h2 id="nomeCidade">Belém</h2>
+
+                <p id="descricao">Pesquise uma cidade</p>
+
+                <img
+                    id="iconeClima"
+                    src=""
+                    alt="Ícone representando o clima"
+                >
+
+                <h3 id="temperatura">-- °C</h3>
+
+                <p id="sensacao">Sensação térmica: -- °C</p>
+
+            </div>
+
+            <div class="informacoes">
+
+                <div class="card">
+                    <span>💧</span>
+                    <h3>Umidade</h3>
+                    <p id="umidade">--%</p>
+                </div>
+
+                <div class="card">
+                    <span>💨</span>
+                    <h3>Vento</h3>
+                    <p id="vento">-- km/h</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>ClimaTempo © 2027 - Projeto de estudos</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
